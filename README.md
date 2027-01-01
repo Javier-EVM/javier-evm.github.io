@@ -1,6 +1,8 @@
 # Javier Valenzuela — Portafolio profesional
 
-Sitio estático bilingüe. Solo requiere un navegador, no tiene dependencias externas ni backend.
+Sitio estático bilingüe con fotografía profesional incorporada. Solo requiere un navegador, no tiene dependencias externas ni backend.
+
+**URL del portafolio:** https://javier-evm.github.io/
 
 ## Publicación en GitHub Pages
 
@@ -14,8 +16,8 @@ Sitio estático bilingüe. Solo requiere un navegador, no tiene dependencias ext
 Abre directamente `index.html` o ejecuta `python -m http.server 8000` desde esta carpeta.
 
 ## Próximos pasos
-- Confirmar usuario de GitHub y revisar textos antes de publicar.
-- Agregar fotografía profesional, CV y enlaces a repositorios únicamente cuando estén disponibles.
+- Validar el despliegue público en GitHub Pages.
+- Agregar el CV y enlaces a repositorios cuando estén disponibles.
 - Añadir estudios de caso con código público, capturas y resultados verificados.
 - No publicar datos ni código propietario, secretos, API keys o archivos internos de terceros.
 
